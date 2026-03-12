@@ -1,0 +1,33 @@
+{
+  "name": "cursor-agent-open",
+  "version": "0.1.0",
+  "description": "A hobby reimplementation of a Cursor-style AI coding agent",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "bin": {
+    "cursor-agent": "dist/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "chalk": "^5.0.0",
+    "commander": "^12.0.0",
+    "glob": "^11.0.0",
+    "marked": "^15.0.0",
+    "openai": "^4.0.0",
+    "turndown": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/turndown": "^5.0.6",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

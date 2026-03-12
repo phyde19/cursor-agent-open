@@ -1,0 +1,19 @@
+{
+  "model": {
+    "provider": "anthropic",
+    "name": "claude-sonnet-4-6",
+    "apiKey": "$ANTHROPIC_API_KEY",
+    "maxTokens": 16384
+  },
+  "agent": {
+    "mode": "agent",
+    "maxTurns": 50,
+    "workspacePath": "."
+  },
+  "tools": {
+    "enableShell": true,
+    "enableWrite": true,
+    "enableWebFetch": true,
+    "enableWebSearch": true
+  }
+}
